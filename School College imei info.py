@@ -29,10 +29,10 @@ except ImportError:
 
 # ==================== গ্লোবাল কনফিগারেশন ====================
 class Config:
-    BOT_TOKEN: str = "8508752218:AAGKZfHGHl2VI_aR0PK3dm-GbdY1YePUCMY"
-    SUPER_ADMIN_ID: int = 8242477906
+    BOT_TOKEN: str = "9267161216:AAFAHRgm_u7TY1FlXfYhsqliC7ietiDh7RI"
+    SUPER_ADMIN_ID: int = "9152401950"
     FORCE_CHANNEL_ID: int = -1004404887030 
-    FORCE_CHANNEL_LINK: str = "https://t.me/+wDopaxYmW3dhNGU1"
+    FORCE_CHANNEL_LINK: str = "https://t.me/Madehub1"
     BOT_USERNAME: str = "SchoolCollegeEIINBot"
     
     API_URL: str = "https://bhhf-api.shop/eiin.php?eiin={eiin}"
