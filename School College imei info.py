@@ -29,7 +29,7 @@ except ImportError:
 
 # ==================== গ্লোবাল কনফিগারেশন ====================
 class Config:
-    BOT_TOKEN: str = "9267161216:AAFAHRgm_u7TY1FlXfYhsqliC7ietiDh7RI"
+    BOT_TOKEN: str = "9131575790:AAHvD6YaAeGM1Lv77kjXe2YSqHaJ5jytfuY"
     SUPER_ADMIN_ID: int = "9152401950"
     FORCE_CHANNEL_ID: int = -1004404887030 
     FORCE_CHANNEL_LINK: str = "https://t.me/Madehub1"
