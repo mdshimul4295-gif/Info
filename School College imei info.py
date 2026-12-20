@@ -35,7 +35,7 @@ class Config:
     FORCE_CHANNEL_LINK: str = "https://t.me/Madehub1"
     BOT_USERNAME: str = "SchoolCollegeEIINBot"
     
-    API_URL: str = "https://bhhf-api.shop/eiin.php?eiin={eiin}"
+    API_URL: str = "https://teacher-details-api.devbd.workers.dev/?eiin={eiin}"
     DATABASE_NAME: str = "production_eiin_v3.db"
     
     SEARCH_COST: int = 2
@@ -524,7 +524,7 @@ def process_eiin_search_request(message: types.Message):
                 "━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
             )
 
-            raw_image = faculty.get("Photo") or faculty.get("ImageUrl") or faculty.get("ProfilePic") or faculty.get("Image")
+            raw_image = faculty.get("image_url") or faculty.get("Photo") or faculty.get("ImageUrl") or faculty.get("ProfilePic") or faculty.get("Image")
             final_image_url = None
             
             if raw_image and str(raw_image).strip() != "-":
